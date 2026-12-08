@@ -1,32 +1,40 @@
-<img src="assets/jade-header.svg" width="960" alt="Jade · IoT Engineering · AI · Robotics · Embedded">
+
+<img src="assets/jade-header.svg" width="100%" alt="Jade">
 
 <div align="center">
 
-### こんにちは、Jadeです ૮ ˶ᵔ ᵕ ᵔ˶ ა  
-**IoT Engineering**  
-AI · Robotics · Embedded
+`IoT Engineering`  ·  `AI`  ·  `Robotics`
+
+物事の仕組みを知ることが好きです。  
+૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა
 
 </div>
 
----
+### ୨୧ Projects
 
-### UAMirror · 知行鏡 ♡
+**UAMirror · 知行鏡**
 
-大学生の学習・生活・運動データを対象とした  
-説明可能な行動分析・支援プラットフォーム。
+説明可能な AI による学生行動分析システム。
 
-`StudyAgent` · `LifeAgent` · `SportAgent`  
-`Harness` · `Fusion` · `Explainability`
+`Multi-Agent` · `Harness` · `SHAP` · `MAP`
 
----
+**Astro Explorer**
 
-### Tech ૮ ˶ᵔ ᵕ ᵔ˶ ა
+実際の天文データに基づく 3D 宇宙探索。
 
-`Python` `C` `C++` `ROS 2` `STM32` `Git` `Linux`
+`Godot` · `Astronomical Data` · `3D Visualization`
 
----
+### ୨୧ Tech Stack
 
-### Other Projects ♡
+![Python](https://img.shields.io/badge/Python-DCE8F5?style=flat-square&logo=python&logoColor=536D8C)
+![C](https://img.shields.io/badge/C-E8DDF4?style=flat-square&logo=c&logoColor=78628F)
+![C++](https://img.shields.io/badge/C++-F3DFE8?style=flat-square&logo=cplusplus&logoColor=986D83)
+![ROS2](https://img.shields.io/badge/ROS_2-DCE8F5?style=flat-square&logo=ros&logoColor=536D8C)
+![STM32](https://img.shields.io/badge/STM32-E8DDF4?style=flat-square&logo=stmicroelectronics&logoColor=78628F)
+![Linux](https://img.shields.io/badge/Linux-F3DFE8?style=flat-square&logo=linux&logoColor=986D83)
+![Git](https://img.shields.io/badge/Git-DCE8F5?style=flat-square&logo=git&logoColor=536D8C)
+![Godot](https://img.shields.io/badge/Godot-E8DDF4?style=flat-square&logo=godotengine&logoColor=78628F)
 
-- ROS 2 Navigation
-- STM32 / Embedded Systems
+<div align="center">
+<sub>˚₊‧ 夢中になれるものを、ひとつずつ。 ‧₊˚</sub>
+</div>
