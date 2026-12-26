@@ -1,10 +1,4 @@
-<img src="assets/jade-header.svg" width="100%" alt="Jade">
-
-<div align="center">
-
-`IoT Engineering`  ·  `AI`  ·  `Robotics`
-
-</div>
+<img src="assets/jade-lilac-cat.svg" width="100%" alt="Jade">
 
 ### ୨୧ Projects
 
