@@ -1,12 +1,8 @@
-
 <img src="assets/jade-header.svg" width="100%" alt="Jade">
 
 <div align="center">
 
 `IoT Engineering`  ·  `AI`  ·  `Robotics`
-
-物事の仕組みを知ることが好きです。  
-૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა
 
 </div>
 
@@ -14,13 +10,13 @@
 
 **UAMirror · 知行鏡**
 
-説明可能な AI による学生行動分析システム。
+Analyzes student behavior and uses SHAP to explain model predictions.
 
 `Multi-Agent` · `Harness` · `SHAP` · `MAP`
 
 **Astro Explorer**
 
-実際の天文データに基づく 3D 宇宙探索。
+Explore space in 3D using real astronomical data.
 
 `Godot` · `Astronomical Data` · `3D Visualization`
 
@@ -34,7 +30,3 @@
 ![Linux](https://img.shields.io/badge/Linux-F3DFE8?style=flat-square&logo=linux&logoColor=986D83)
 ![Git](https://img.shields.io/badge/Git-DCE8F5?style=flat-square&logo=git&logoColor=536D8C)
 ![Godot](https://img.shields.io/badge/Godot-E8DDF4?style=flat-square&logo=godotengine&logoColor=78628F)
-
-<div align="center">
-<sub>˚₊‧ 夢中になれるものを、ひとつずつ。 ‧₊˚</sub>
-</div>
